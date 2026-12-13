@@ -1,0 +1,8 @@
+[package]
+name = "preview"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ember_engine = { path = "../ember_engine" }
+minifb = "0.27"

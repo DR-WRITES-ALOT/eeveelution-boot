@@ -29,7 +29,7 @@ values are semicolon-separated paths in priority order.
 
 | Variable | Default |
 | --- | --- |
-| `EMBERBOOT_LINUX_PATHS` | `\EFI\Linux\arch-linux.efi;\EFI\arch\grubx64.efi;\EFI\systemd\systemd-bootx64.efi` |
+| `EMBERBOOT_LINUX_PATHS` | `\EFI\systemd\systemd-bootx64.efi;\EFI\arch\grubx64.efi;\EFI\Linux\arch-linux.efi` |
 | `EMBERBOOT_WINDOWS_PATHS` | `\EFI\Microsoft\Boot\bootmgfw.efi` |
 | `EMBERBOOT_ESP_GUID` | Scan firmware-visible filesystems. Set a GPT partition GUID to restrict both choices. |
 

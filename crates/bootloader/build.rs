@@ -29,7 +29,7 @@ fn main() {
     }
     let linux = paths(
         "EMBERBOOT_LINUX_PATHS",
-        r"\EFI\Linux\arch-linux.efi;\EFI\arch\grubx64.efi;\EFI\systemd\systemd-bootx64.efi",
+        r"\EFI\systemd\systemd-bootx64.efi;\EFI\arch\grubx64.efi;\EFI\Linux\arch-linux.efi",
     );
     let windows = paths(
         "EMBERBOOT_WINDOWS_PATHS",

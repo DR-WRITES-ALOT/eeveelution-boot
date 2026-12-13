@@ -1,4 +1,4 @@
-"""Build the original geometric Emberboot theme without external assets."""
+"""Build the original geometric Eeveelution Boot theme without external assets."""
 
 from itertools import groupby
 from pathlib import Path

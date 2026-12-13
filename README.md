@@ -1,4 +1,4 @@
-# Emberboot
+# Eeveelution Boot
 
 A silent, animated x86-64 UEFI selector for Linux and Windows. Pick an amber
 or cyan crystal and watch the drone power up before firmware starts your
@@ -29,9 +29,9 @@ values are semicolon-separated paths in priority order.
 
 | Variable | Default |
 | --- | --- |
-| `EMBERBOOT_LINUX_PATHS` | `\EFI\systemd\systemd-bootx64.efi;\EFI\arch\grubx64.efi;\EFI\Linux\arch-linux.efi` |
-| `EMBERBOOT_WINDOWS_PATHS` | `\EFI\Microsoft\Boot\bootmgfw.efi` |
-| `EMBERBOOT_ESP_GUID` | Scan firmware-visible filesystems. Set a GPT partition GUID to restrict both choices. |
+| `EEVEELUTION_BOOT_LINUX_PATHS` | `\EFI\systemd\systemd-bootx64.efi;\EFI\arch\grubx64.efi;\EFI\Linux\arch-linux.efi` |
+| `EEVEELUTION_BOOT_WINDOWS_PATHS` | `\EFI\Microsoft\Boot\bootmgfw.efi` |
+| `EEVEELUTION_BOOT_ESP_GUID` | Scan firmware-visible filesystems. Set a GPT partition GUID to restrict both choices. |
 
 The removable fallback path `\EFI\BOOT\BOOTX64.EFI` is reserved for USB
 testing and is rejected as a chainload target. Configure a distinct OS

@@ -188,7 +188,7 @@ def main():
         run("cargo", "build-uefi")
         target_dir = Path(env.get("CARGO_TARGET_DIR", ROOT / "target"))
         env["EFI_BINARY"] = str(ROOT / target_dir / "x86_64-unknown-uefi/release/bootloader.efi")
-    with tempfile.TemporaryDirectory(prefix="emberboot-") as temp:
+    with tempfile.TemporaryDirectory(prefix="eeveelution-boot-") as temp:
         root = Path(temp)
         fixtures = build_fixtures(root)
         invalid = root / "not-an-efi.bin"

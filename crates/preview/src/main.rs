@@ -5,7 +5,7 @@ const W: usize = 960;
 const H: usize = 540;
 
 fn main() {
-    let mut window = Window::new("Emberboot Preview", W, H, WindowOptions::default())
+    let mut window = Window::new("Eeveelution Boot Preview", W, H, WindowOptions::default())
         .expect("Failed to open window");
     window.set_target_fps(60);
 

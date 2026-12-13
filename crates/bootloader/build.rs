@@ -21,21 +21,21 @@ fn paths(name: &str, defaults: &str) -> String {
 
 fn main() {
     for name in [
-        "EMBERBOOT_LINUX_PATHS",
-        "EMBERBOOT_WINDOWS_PATHS",
-        "EMBERBOOT_ESP_GUID",
+        "EEVEELUTION_BOOT_LINUX_PATHS",
+        "EEVEELUTION_BOOT_WINDOWS_PATHS",
+        "EEVEELUTION_BOOT_ESP_GUID",
     ] {
         println!("cargo:rerun-if-env-changed={name}");
     }
     let linux = paths(
-        "EMBERBOOT_LINUX_PATHS",
+        "EEVEELUTION_BOOT_LINUX_PATHS",
         r"\EFI\systemd\systemd-bootx64.efi;\EFI\arch\grubx64.efi;\EFI\Linux\arch-linux.efi",
     );
     let windows = paths(
-        "EMBERBOOT_WINDOWS_PATHS",
+        "EEVEELUTION_BOOT_WINDOWS_PATHS",
         r"\EFI\Microsoft\Boot\bootmgfw.efi",
     );
-    let esp = env::var("EMBERBOOT_ESP_GUID")
+    let esp = env::var("EEVEELUTION_BOOT_ESP_GUID")
         .ok()
         .map_or("None".to_owned(), |guid| {
             format!("Some(uefi::guid!({guid:?}))")

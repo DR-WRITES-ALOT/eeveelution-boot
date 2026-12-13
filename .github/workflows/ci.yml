@@ -17,7 +17,7 @@ jobs:
         working-directory: target/x86_64-unknown-uefi/release
       - uses: actions/upload-artifact@v4
         with:
-          name: emberboot-x86_64
+          name: eeveelution-boot-x86_64
           path: |
             target/x86_64-unknown-uefi/release/bootloader.efi
             target/x86_64-unknown-uefi/release/SHA256SUMS
@@ -30,7 +30,7 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: emberboot-x86_64
+          name: eeveelution-boot-x86_64
       - run: gh release create "$GITHUB_REF_NAME" bootloader.efi SHA256SUMS --verify-tag --generate-notes
         env:
           GH_TOKEN: ${{ github.token }}

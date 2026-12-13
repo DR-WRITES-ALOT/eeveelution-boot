@@ -61,5 +61,6 @@ cargo test --locked -p ember_engine
 python3 tools/test_qemu.py
 ```
 
-See [architecture](docs/ARCHITECTURE.md) and [contributing](CONTRIBUTING.md).
+See [architecture](docs/ARCHITECTURE.md), [boot troubleshooting](docs/TROUBLESHOOTING.md),
+and [contributing](CONTRIBUTING.md).
 The code and original theme generator are distributed under the MIT license.

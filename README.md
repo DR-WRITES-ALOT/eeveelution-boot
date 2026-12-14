@@ -6,6 +6,14 @@ existing OS loader.
 
 ![Desktop preview of both boot choices](docs/demo.gif)
 
+[Download v0.1.0](https://github.com/DR-WRITES-ALOT/eeveelution-boot/releases/tag/v0.1.0)
+
+| Where | Expected result |
+| --- | --- |
+| Desktop preview | Replay the animation for either crystal without booting another OS. |
+| QEMU | Try the UEFI controls in a disposable VM and see the missing-loader recovery screen when no OS is attached. |
+| Hardware | The selected crystal launches the corresponding existing OS loader when its path is configured. |
+
 ## Try it
 
 ```sh
